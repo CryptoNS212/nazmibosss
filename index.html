@@ -1,0 +1,377 @@
+!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nazmi Boss</title>
+
+<style>.hero {
+    animation: fadeIn 2s ease;
+}
+
+
+.card {
+    animation: slideUp 1s ease;
+    transition: transform 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+button {
+    transition: transform 0.3s;
+}
+
+
+button:hover {
+    transform: scale(1.1);
+}
+
+
+/* FADE IN */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* SLIDE UP */
+
+@keyframes slideUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+/* MENY */
+.navbar {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+
+/* START SEKTION */
+.hero {
+    text-align: center;
+    padding: 60px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: gray;
+}
+
+.hero img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+
+/* TJÄNSTER */
+.services {
+    padding: 50px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    display: inline-block;
+    width: 250px;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+
+/* KONTAKT */
+.contact {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+button {
+    background: white;
+    color: black;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+input, textarea {
+
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+
+}
+
+
+textarea {
+
+    height: 100px;
+    resize: none;
+
+}
+</style>@media (max-width: 600px) {
+
+
+    body {
+        padding: 0;
+    }
+
+
+    /* MENY */
+
+    .navbar {
+        padding: 15px;
+    }
+
+
+    .navbar a {
+        display: block;
+        margin: 10px;
+        font-size: 16px;
+    }
+
+
+
+    /* START */
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+
+    .hero p {
+        font-size: 17px;
+    }
+
+
+    .hero img {
+        width: 90%;
+    }
+
+
+
+    /* TJÄNSTER */
+
+    .services {
+        padding: 20px;
+    }
+
+
+    .card {
+        display: block;
+        width: auto;
+        margin: 20px 0;
+    }
+
+
+
+    /* KONTAKT */
+
+    input, textarea {
+
+        width: 85%;
+
+    }
+
+
+    button {
+
+        width: 85%;
+
+    }
+
+
+}
+
+</head>
+
+
+<body>
+
+
+<!-- MENY -->
+
+<div class="navbar">
+
+<a href="#">Hem</a>
+<a href="#">Tjänster</a>
+<a href="#">Om oss</a>
+<a href="#">Kontakt</a>
+
+</div>
+
+
+
+<!-- START -->
+
+<div class="hero">
+
+<h1>Nazmi Boss</h1>
+
+<p>
+Vi bygger moderna hemsidor för företag.
+</p>
+
+
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f">
+
+
+</div>
+
+
+
+
+
+<!-- TJÄNSTER -->
+
+<div class="services">
+
+<h2>Våra tjänster</h2>
+
+
+<div class="card">
+
+<h3>Webbdesign</h3>
+
+<p>
+Snygga och moderna hemsidor.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>SEO</h3>
+
+<p>
+Vi hjälper företag synas online.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Support</h3>
+
+<p>
+Hjälp och uppdateringar.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- KONTAKT -->
+
+<div class="contact">
+
+<h2>Kontakta oss</h2>
+
+<input type="text" id="name" placeholder="Ditt namn">
+
+<br><br>
+
+<input type="email" id="email" placeholder="Din email">
+
+<br><br>
+
+<textarea id="message" placeholder="Ditt meddelande"></textarea>
+
+<br><br>
+
+<button onclick="sendMessage()">
+    Skicka meddelande
+</button>
+
+</div>
+
+
+
+<script>
+
+function showMessage() {
+    alert("Tack för att du kontaktar Nazmi Boss!");
+}
+
+</script>
+
+<script>
+
+function sendMessage(){
+
+    let name = document.getElementById("name").value;
+
+    if(name == ""){
+        alert("Skriv ditt namn först!");
+    }
+
+    else {
+        alert("Tack " + name + "! Vi kontaktar dig snart.");
+    }
+
+}
+
+</script>
+</body>
+</html>
